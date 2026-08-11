@@ -6,3 +6,5 @@ This repository is created to practice Git and GitHub.
 - git
 - github
 - vscode
+
+login validation improvements
