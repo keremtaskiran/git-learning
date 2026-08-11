@@ -8,3 +8,7 @@ This repository is created to practice Git and GitHub.
 - vscode
 
 login validation improvements
+
+## Branch Practice
+
+This change was made on the login-fix branch.
